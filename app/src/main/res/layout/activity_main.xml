@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <Button
+        android:id="@+id/button_sequential_tasks"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Запустить последовательные задачи"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/button_parallel_tasks"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Запустить параллельные задачи"
+        android:layout_marginBottom="24dp" />
+
+    <Button
+        android:id="@+id/button_load_image"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Загрузить изображение собаки"
+        android:layout_marginBottom="16dp" />
+
+    <ImageView
+        android:id="@+id/imageView_dog"
+        android:layout_width="300dp"
+        android:layout_height="300dp"
+        android:scaleType="centerInside"
+        android:background="#EEEEEE"
+        android:contentDescription="Изображение собаки" />
+
+</LinearLayout>
